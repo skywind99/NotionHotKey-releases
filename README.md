@@ -1,5 +1,3 @@
-# NotionHotKey-releases
-
 # Notion HotKey — 배포
 
 단축키로 선택한 텍스트를 Notion에 저장하는 Windows 프로그램의 설치 파일 배포용 저장소입니다.
