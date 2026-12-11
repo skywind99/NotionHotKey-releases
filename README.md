@@ -6,3 +6,4 @@
 
 최신 릴리스의 `NotionHotKeyInstaller.exe`를 내려받아 실행하세요.
 설치 후 브라우저에서 Notion 로그인만 하면 바로 쓸 수 있습니다.
+<img width="896" height="1344" alt="image" src="https://github.com/user-attachments/assets/374b2c25-30af-4074-ac0c-f13e64c75842" />
